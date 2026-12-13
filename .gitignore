@@ -1,4 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build / test output
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors / OS
 .idea/
-nodejs/node_modules/
-react/react-front/node_modules/
-mongodb/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
